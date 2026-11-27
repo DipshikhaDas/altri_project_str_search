@@ -1,0 +1,6 @@
+node_modules
+.next
+Dockerfile
+.dockerignore
+.env*
+next-env.d.ts
